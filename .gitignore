@@ -1,0 +1,8 @@
+profile.json
+approvals.json
+.venv/
+__pycache__/
+reports/
+state.db*
+.env
+*.log
