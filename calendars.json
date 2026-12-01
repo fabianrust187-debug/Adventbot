@@ -1,0 +1,632 @@
+[
+  {
+    "id": "001",
+    "name": "ALDI Nord",
+    "status": "blocked",
+    "url": "https://www.aldiventskalender.de/nord",
+    "terms_url": "https://www.aldiventskalender.de/teilnahmebedingungen",
+    "source": "https://www.aldiventskalender.de/teilnahmebedingungen",
+    "reviewed_on": "2026-12-01",
+    "note": "Automatisierung verboten; 6., 13., 20.12. nur App."
+  },
+  {
+    "id": "002",
+    "name": "Dallmayr",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "003",
+    "name": "dm",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "004",
+    "name": "FOCUS online",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "005",
+    "name": "Kaufland",
+    "status": "pending",
+    "url": "https://filiale.kaufland.de/highlights/adventskalender.html",
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "006",
+    "name": "connect",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "007",
+    "name": "TEEKANNE",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "008",
+    "name": "Fressnapf",
+    "status": "pending",
+    "url": "https://www.fressnapf.de/aktionen-angebote/online-adventskalender/",
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "009",
+    "name": "Erwin Müller",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "010",
+    "name": "Avocadostore",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "011",
+    "name": "CAMP DAVID SOCCX",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "012",
+    "name": "schauinsland-reisen",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "013",
+    "name": "plus Magazin",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "014",
+    "name": "FC Bayern München",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "015",
+    "name": "Müller Spielwaren",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "016",
+    "name": "Douglas",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "017",
+    "name": "Netto",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "018",
+    "name": "Runnersworld",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "019",
+    "name": "hessnatur",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "020",
+    "name": "Reformhaus",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "021",
+    "name": "Ludwig Meister",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "022",
+    "name": "Targobank",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "023",
+    "name": "HolidayCheck",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "024",
+    "name": "a&o",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "025",
+    "name": "Festool",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "026",
+    "name": "Fritz Berger",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "027",
+    "name": "Hipp",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "028",
+    "name": "t-online",
+    "status": "pending",
+    "url": "https://www.t-online.de/spiele/online-adventskalender/id_101395860/adventskalender-gewinnspiel-2026-jetzt-kostenlos-online-registrieren.html",
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "029",
+    "name": "Milka",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "030",
+    "name": "Berge & Meer",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "031",
+    "name": "tesa",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "032",
+    "name": "AIDA",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "033",
+    "name": "Alternate",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "034",
+    "name": "Bauhaus",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "035",
+    "name": "Breitsamer",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "036",
+    "name": "Call a Pizza",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "037",
+    "name": "Condor",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "038",
+    "name": "Coppenrath & Wiese",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "039",
+    "name": "DHL",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "040",
+    "name": "Dr. Oetker",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "041",
+    "name": "Eintracht Frankfurt",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "042",
+    "name": "EWE",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "043",
+    "name": "FC Augsburg",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "044",
+    "name": "Foto Erhardt",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "045",
+    "name": "Gardena",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "046",
+    "name": "Haribo",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "047",
+    "name": "Hugendubel",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "048",
+    "name": "Vedes",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "049",
+    "name": "Rossmann",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "050",
+    "name": "SharkNinja",
+    "status": "pending",
+    "url": null,
+    "terms_url": null,
+    "source": "https://www.gute-adventskalender.de/adventskalender-gewinnspiele/",
+    "reviewed_on": null,
+    "note": "Redaktionell gelistet; Veranstalterbedingungen und Direktlink noch einzeln prüfen."
+  },
+  {
+    "id": "051",
+    "name": "ADAC",
+    "status": "blocked",
+    "url": null,
+    "terms_url": "https://www.adac.de/rechtliches/teilnahmebedingungen-adventskalender//",
+    "source": "https://www.adac.de/rechtliches/teilnahmebedingungen-adventskalender//",
+    "reviewed_on": "2026-12-01",
+    "note": "Automatisierte Gewinnspieldienste ausgeschlossen; Instagram."
+  },
+  {
+    "id": "052",
+    "name": "Hager",
+    "status": "blocked",
+    "url": null,
+    "terms_url": "https://hager.com/global/de/teilnahmebedingungen",
+    "source": "https://hager.com/global/de/teilnahmebedingungen",
+    "reviewed_on": "2026-12-01",
+    "note": "Gewinnspiel-Roboter unzulässig."
+  },
+  {
+    "id": "053",
+    "name": "Handyhase",
+    "status": "blocked",
+    "url": null,
+    "terms_url": "https://www.handyhase.de/teilnahmebedingungen-adventskalender-gewinnspiel-2026/",
+    "source": "https://www.handyhase.de/teilnahmebedingungen-adventskalender-gewinnspiel-2026/",
+    "reviewed_on": "2026-12-01",
+    "note": "Automatisierte Verfahren ausgeschlossen; ein gemeinsamer Lostopf mit DealDoktor und Partnern; E-Mail-Bestätigung."
+  },
+  {
+    "id": "054",
+    "name": "NESCAFÉ",
+    "status": "blocked",
+    "url": null,
+    "terms_url": "https://www.nescafe.com/de/unsere-aktionen/adventskalender/teilnahmebedingungen",
+    "source": "https://www.nescafe.com/de/unsere-aktionen/adventskalender/teilnahmebedingungen",
+    "reviewed_on": "2026-12-01",
+    "note": "Automatisierte Teilnahme ausgeschlossen."
+  },
+  {
+    "id": "055",
+    "name": "Asmodee",
+    "status": "manual",
+    "url": "https://www.asmodee.de/adventskalender-2026",
+    "terms_url": "https://www.asmodee.de/teilnahmebedingungen-asmodee-adventskalender-2026",
+    "source": "https://www.asmodee.de/teilnahmebedingungen-asmodee-adventskalender-2026",
+    "reviewed_on": "2026-12-01",
+    "note": "Aktiver Newsletter und tägliches Losungswort erforderlich."
+  },
+  {
+    "id": "056",
+    "name": "Tatonka",
+    "status": "pending",
+    "url": null,
+    "terms_url": "https://adventskalender.tatonka.com/teilnahmebedingungen",
+    "source": "https://adventskalender.tatonka.com/teilnahmebedingungen",
+    "reviewed_on": "2026-12-01",
+    "note": "Konto und personenbezogene Daten; Automatik nicht freigegeben."
+  },
+  {
+    "id": "057",
+    "name": "ETL",
+    "status": "manual",
+    "url": null,
+    "terms_url": "https://www.etl.de/teilnahmebedingungen-etl-adventskalender-gewinnspiele-2026/",
+    "source": "https://www.etl.de/teilnahmebedingungen-etl-adventskalender-gewinnspiele-2026/",
+    "reviewed_on": "2026-12-01",
+    "note": "Instagram-Kommentar; Hauptgewinn einmal mit Lösungswort."
+  },
+  {
+    "id": "058",
+    "name": "BABOR",
+    "status": "manual",
+    "url": null,
+    "terms_url": "https://de.babor.com/service/teilnahmebedingungen-adventskalender-gewinnspiel-2026",
+    "source": "https://de.babor.com/service/teilnahmebedingungen-adventskalender-gewinnspiel-2026",
+    "reviewed_on": "2026-12-01",
+    "note": "Instagram der Flagship Stores."
+  },
+  {
+    "id": "059",
+    "name": "Harburg Arcaden",
+    "status": "manual",
+    "url": null,
+    "terms_url": "https://harburg-arcaden.de/gewinnspiele",
+    "source": "https://harburg-arcaden.de/gewinnspiele",
+    "reviewed_on": "2026-12-01",
+    "note": "Instagram/Facebook."
+  },
+  {
+    "id": "060",
+    "name": "Open Experience",
+    "status": "pending",
+    "url": "https://openexperience.de/adventskalender",
+    "terms_url": "https://openexperience.de/adventskalender/teilnahmebedingungen/",
+    "source": "https://openexperience.de/adventskalender/teilnahmebedingungen/",
+    "reviewed_on": "2026-12-01",
+    "note": "E-Mail und Zustimmung; keine Automatikfreigabe."
+  },
+  {
+    "id": "061",
+    "name": "PILOT",
+    "status": "pending",
+    "url": null,
+    "terms_url": "https://www.pilotpen.de/TNB-Adventskalender",
+    "source": "https://www.pilotpen.de/TNB-Adventskalender",
+    "reviewed_on": "2026-12-01",
+    "note": "Newsletter-Hinweise; keine Automatikfreigabe."
+  },
+  {
+    "id": "062",
+    "name": "Frosted Games",
+    "status": "manual",
+    "url": "https://frostedgames.de/adventsaktion/",
+    "terms_url": "https://frostedgames.de/teilnahmebedingungen-adventsgewinnspiele-2026/",
+    "source": "https://frostedgames.de/teilnahmebedingungen-adventsgewinnspiele-2026/",
+    "reviewed_on": "2026-12-01",
+    "note": "Wechselnde Plattformen und Teilnahmeaufgaben."
+  },
+  {
+    "id": "063",
+    "name": "B&B HOTELS",
+    "status": "manual",
+    "url": null,
+    "terms_url": "https://www.hotel-bb.com/de/teilnahmebedingungen-fuer-den-bb-hotels-social-media-adventskalender-2026-und-die-darin-enthaltenen",
+    "source": "https://www.hotel-bb.com/de/teilnahmebedingungen-fuer-den-bb-hotels-social-media-adventskalender-2026-und-die-darin-enthaltenen",
+    "reviewed_on": "2026-12-01",
+    "note": "Instagram/TikTok."
+  }
+]
